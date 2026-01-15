@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: com.expensetracker.auth.AuthServiceTest
+-------------------------------------------------------------------------------
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 9.879 s -- in com.expensetracker.auth.AuthServiceTest
